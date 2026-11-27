@@ -431,7 +431,7 @@ footer p {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    margin-top: 40px;
+    margin: 0 0 40px;
     color: var(--muted);
     text-decoration: none;
     font-size: 0.8rem;
@@ -449,12 +449,14 @@ footer p {
 .social-links {
     display: flex;
     justify-content: center;
-    gap: 34px;
-    margin-top: 36px;
+    align-items: center;
+    gap: 56px;
+    margin-top: 64px;
 }
 
 .social-links a {
     color: var(--muted);
+    text-decoration: none;
     display: inline-flex;
     padding: 6px;  /* larger tap target */
     transition: color 0.2s, transform 0.2s;
@@ -463,4 +465,19 @@ footer p {
 .social-links a:hover {
     color: var(--accent);
     transform: translateY(-2px);
+}
+
+.ebird-wordmark {
+    font-family: var(--sans);
+    font-size: 1.35rem;
+    font-weight: 600;
+    line-height: 26px;
+    letter-spacing: -0.01em;
+}
+
+@media (max-width: 600px) {
+    .social-links {
+        gap: 34px;
+        margin-top: 44px;
+    }
 }
