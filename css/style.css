@@ -426,8 +426,8 @@ footer p {
     }
 }
 
-/* ---------- Instagram link (Gallery) ---------- */
-.instagram-link {
+/* ---------- Profile links (Gallery, Publications) ---------- */
+.instagram-link, .profile-link {
     display: inline-flex;
     align-items: center;
     gap: 10px;
@@ -441,6 +441,26 @@ footer p {
     transition: color 0.2s;
 }
 
-.instagram-link:hover {
+.instagram-link:hover, .profile-link:hover {
     color: var(--accent);
+}
+
+/* ---------- Icon row (Home) ---------- */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 34px;
+    margin-top: 36px;
+}
+
+.social-links a {
+    color: var(--muted);
+    display: inline-flex;
+    padding: 6px;  /* larger tap target */
+    transition: color 0.2s, transform 0.2s;
+}
+
+.social-links a:hover {
+    color: var(--accent);
+    transform: translateY(-2px);
 }
