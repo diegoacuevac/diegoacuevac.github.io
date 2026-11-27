@@ -22,12 +22,11 @@
         <div class="CV">
             <img src="img/photos/prunellei.JPG" alt="Coeligena prunellei" title="Coeligena prunellei" class="contact-image">
             <div class="Contact-text">
-                <p> 
-                    <h2 class="single-line">Louisiana State University<br>
+                <h2 class="single-line">Louisiana State University<br>
                     Museum of Natural Science<br>
-                    119 Foster Hall, LA 70803<br><br>
-                    <a href="mailto:diegoacuevac@gmail.com">diegoacuevac@gmail.com</a></h2></h2>
-                </p>
+                    119 Foster Hall<br>
+                    Baton Rouge, LA 70803<br><br>
+                    <a href="mailto:diegoacuevac@gmail.com">diegoacuevac@gmail.com</a></h2>
             </div>
         </div>
     </main>
@@ -36,7 +35,7 @@
     </footer>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
-            var currentPath = window.location.pathname.split('/').pop();
+            var currentPath = window.location.pathname.split('/').pop() || 'index.html';
             var tablinks = document.getElementsByClassName("tablinks");
 
             for (var i = 0; i < tablinks.length; i++) {

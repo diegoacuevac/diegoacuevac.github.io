@@ -16,18 +16,18 @@
             <a href="Gallery.html" class="tablinks">Gallery</a>
             <a href="Contact.html" class="tablinks">Contact</a>
         </div>
-        <h1>Diego A. Cueva C. MSc.</h1>
+        <h1>Diego A. Cueva C., M.Sc.</h1>
         <h2>Evolutionary Biologist</h2>
     </header>
     <main>
-        <img src="img/photos/vitellinus.jpg" alt="M-vitellinus" title="Manacus vitellinus (Golden-collared Manakin)" class="foto-vitellinus">
+        <img src="img/photos/vitellinus.jpg" alt="Manacus vitellinus (Golden-collared Manakin)" title="Manacus vitellinus (Golden-collared Manakin)" class="foto-vitellinus">
     </main>
     <footer>
         <p>© 2024 Diego Cueva. All rights reserved.</p>
     </footer>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
-            var currentPath = window.location.pathname.split('/').pop();
+            var currentPath = window.location.pathname.split('/').pop() || 'index.html';
             var tablinks = document.getElementsByClassName("tablinks");
 
             for (var i = 0; i < tablinks.length; i++) {

@@ -21,10 +21,10 @@
     <main>
         <div class="gallery-container">
             <div class="gallery-item">
-                <img src="img/photos/gallery3.jpeg" alt="Gallery Image 3" title="Bucco noanamae" class="gallery">
+                <img src="img/photos/gallery2.jpg" alt="Harpia harpyja (Harpy Eagle)" title="Harpia harpyja" class="gallery">
             </div>
             <div class="gallery-item">
-                <img src="img/photos/gallery2.jpg" alt="Gallery Image 2" title="Harpia harpyja" class="gallery">
+                <img src="img/photos/gallery3.jpeg" alt="Bucco noanamae (Sooty-capped Puffbird)" title="Bucco noanamae" class="gallery">
             </div>
         </div>
     </main>
@@ -33,7 +33,7 @@
     </footer>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
-            var currentPath = window.location.pathname.split('/').pop();
+            var currentPath = window.location.pathname.split('/').pop() || 'index.html';
             var tablinks = document.getElementsByClassName("tablinks");
 
             for (var i = 0; i < tablinks.length; i++) {

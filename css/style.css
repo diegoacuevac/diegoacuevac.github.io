@@ -23,15 +23,24 @@ h1 {
 h2 {
     font-size: 1.5em;
     padding: 3px 0;
-    background-color: rgb(230, 230, 230)
+    background-color: rgb(230, 230, 230);
 }
 body {
     font-size: 1.2em;
     background-color: rgb(230, 230, 230);
+    overflow-x: hidden; /* Prevents sideways scrolling on phones */
+}
+/* Images never wider than the screen */
+img {
+    max-width: 100%;
+    height: auto;
 }
 /* Basic styling for tabs */
 .tab {
-    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap; /* Tabs wrap onto a second line on narrow screens */
+    justify-content: center;
+    padding: 4px 0;
     background-color: rgb(230, 230, 230); /* Semi-transparent background color for the tabs */
 }
 
@@ -106,12 +115,13 @@ body {
 }
 .image-publications {
     height: 250px;
-    width: auto%;
+    width: auto;
     margin: 10px;
 }
 .publications{
     margin: 0 5% 5% 5%;
     text-align: justify;
+    overflow-wrap: anywhere; /* Long DOI links wrap instead of overflowing */
 }
 
 /* Outreach content styling */
@@ -176,19 +186,24 @@ body {
     text-align: center;
 }
 .contact-image{
-    align-items: center;
-    margin-top: 10%;
-    margin-bottom: 10%;
+    margin-top: 5%;
+    margin-bottom: 5%;
     height: 300px;
-    width: auto%;
+    width: auto;
 }
 .Contact-text {
-    margin: 5% 15% 5% 5%;
+    margin: 5%;
     text-align: center;
+    overflow-wrap: anywhere;
 }
-/* Ensures "Louisiana State University" stays on a single line */
-.single-line {
-    white-space: nowrap;
+/* Keeps "Louisiana State University" on a single line (wide screens only) */
+@media (min-width: 768px) {
+    .single-line {
+        white-space: nowrap;
+    }
+    .Contact-text {
+        margin: 5% 15% 5% 5%;
+    }
 }
 
 footer {
@@ -200,4 +215,36 @@ footer {
     margin: 10%;
     margin-top: 2%;
     text-align: justify;
+    overflow-wrap: anywhere;
+}
+
+/* Phone layout */
+@media (max-width: 600px) {
+    body {
+        font-size: 1.05em;
+    }
+    h1 {
+        font-size: 1.7em;
+    }
+    h2 {
+        font-size: 1.25em;
+    }
+    .tab a {
+        padding: 8px 10px; /* Larger tap targets */
+    }
+    /* Left-aligned text avoids large gaps between words on narrow screens */
+    .publications, .outreach, .CV-text, .references {
+        text-align: left;
+    }
+    .publications, .outreach, .references {
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+    .image-publications, .contact-image {
+        height: auto;
+        max-width: 90%;
+    }
+    .gallery-container {
+        gap: 0;
+    }
 }
