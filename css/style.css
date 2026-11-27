@@ -213,10 +213,9 @@ p {
     font-family: var(--serif);
     font-size: 1.45rem;
     line-height: 1.5;
-    font-style: italic;
     color: var(--ink);
     text-align: center;
-    max-width: 52ch;
+    max-width: 960px;
     margin: 0 auto 30px;
 }
 
@@ -276,7 +275,8 @@ p {
 
 /* ---------- Outreach ---------- */
 .outreach {
-    max-width: var(--measure);
+    max-width: none;  /* same width as the photos */
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -380,6 +380,7 @@ footer p {
 }
 
 .references {
+    max-width: none;  /* same width as the page content */
     text-align: left;
     letter-spacing: 0;
     font-size: 0.85rem;
