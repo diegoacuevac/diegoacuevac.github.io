@@ -508,3 +508,12 @@ main img:hover {
         transition: none;
     }
 }
+
+/* Same hover lift as the Home icons */
+.instagram-link, .profile-link {
+    transition: color 0.2s, transform 0.2s;
+}
+
+.instagram-link:hover, .profile-link:hover {
+    transform: translateY(-2px);
+}
