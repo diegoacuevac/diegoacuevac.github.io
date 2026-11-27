@@ -481,3 +481,8 @@ footer p {
         margin-top: 44px;
     }
 }
+
+/* Gallery: Instagram link sits below the photos */
+.instagram-link {
+    margin: 40px 0 0;
+}
